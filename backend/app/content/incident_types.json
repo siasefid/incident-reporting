@@ -1,0 +1,168 @@
+{
+  "destinations": {
+    "it_support": {
+      "label": "IT Support"
+    },
+    "information_security_contact": {
+      "label": "Information Security Contact"
+    }
+  },
+  "category_routes": {
+    "suspicious_email_or_message": "it_support",
+    "lost_or_stolen_device": "it_support",
+    "suspicious_account_activity": "it_support",
+    "accidental_information_disclosure": "information_security_contact",
+    "suspicious_computer_behaviour": "it_support",
+    "other_or_unsure": "information_security_contact"
+  },
+  "incident_types": [
+    {
+      "id": "suspicious_email_or_message",
+      "title": "Suspicious email or message",
+      "description": "A message seems unusual, unexpected, or asks you to take an action you are unsure about.",
+      "recognition_indicators": [
+        "It asks you to sign in, share information, or act urgently.",
+        "The sender or request is unexpected, even if the message looks familiar.",
+        "A link, attachment, or request does not fit what you expected."
+      ],
+      "practical_examples": [
+        "A message says your work account will be closed today unless you use a link to sign in.",
+        "You receive an unexpected attachment or a message asking you to share a sign-in code."
+      ],
+      "recommended_actions": [
+        "Stop interacting with the message.",
+        "Leave the message available so it can be checked later.",
+        "Report what you observed, including any action you already took.",
+        "If you entered your password or opened an attachment, include that in your report and seek assistance promptly."
+      ],
+      "actions_to_avoid": [
+        "Do not click unfamiliar links or open suspicious attachments.",
+        "Do not delete the message or continue the conversation."
+      ],
+      "next_step_instructions": "Keep the suspicious message available and follow the instructions of your organisation's IT Support contact. If you entered credentials or opened an attachment, tell IT Support promptly."
+    },
+    {
+      "id": "lost_or_stolen_device",
+      "title": "Lost or stolen device",
+      "description": "A work device is missing or may have been taken, and it could contain work information.",
+      "recognition_indicators": [
+        "A work laptop, phone, or other device is missing.",
+        "A device containing work information may have been stolen."
+      ],
+      "practical_examples": [
+        "You cannot find your work phone after travelling, and it may contain work email."
+      ],
+      "recommended_actions": [
+        "Report the missing device promptly, even if you are still looking for it.",
+        "If known, provide where and when you last saw it.",
+        "Explain whether it may contain organisational information.",
+        "Seek assistance from your organisation's IT Support contact."
+      ],
+      "actions_to_avoid": [
+        "Do not delay reporting while waiting to see if the device turns up.",
+        "Do not put yourself at risk trying to recover it.",
+        "Do not take remote technical actions unless your organisation has authorised them."
+      ],
+      "next_step_instructions": "Contact your organisation's IT Support promptly and follow its instructions for the missing device and any work accounts that may be affected."
+    },
+    {
+      "id": "suspicious_account_activity",
+      "title": "Suspicious account activity",
+      "description": "You notice sign-in activity or account changes that you did not expect or make.",
+      "recognition_indicators": [
+        "You receive a sign-in notification you did not expect.",
+        "An authentication request appears that you did not start.",
+        "You notice unfamiliar changes to an account."
+      ],
+      "practical_examples": [
+        "Your work account asks you to approve a sign-in when you are not trying to sign in."
+      ],
+      "recommended_actions": [
+        "Do not approve an authentication request you did not start.",
+        "Stop interacting with activity that seems suspicious.",
+        "Report what you observed promptly.",
+        "Follow your organisation's approved account-security procedures."
+      ],
+      "actions_to_avoid": [
+        "Do not share passwords or authentication codes.",
+        "Do not approve an unfamiliar sign-in request.",
+        "Do not investigate the account beyond your assigned responsibilities."
+      ],
+      "next_step_instructions": "Contact your organisation's IT Support and follow its approved account-security instructions. Include whether you approved a request or shared any information."
+    },
+    {
+      "id": "accidental_information_disclosure",
+      "title": "Accidental information disclosure",
+      "description": "Work information may have been shared with someone who should not have access to it.",
+      "recognition_indicators": [
+        "An internal document was sent to an unintended recipient.",
+        "A file may have been shared with people who are not authorised to see it."
+      ],
+      "practical_examples": [
+        "You send a work document to the wrong email recipient or discover a file link has wider access than intended."
+      ],
+      "recommended_actions": [
+        "Stop any further sharing of the information.",
+        "Report what information may have been disclosed.",
+        "If known, explain who may have received or accessed it.",
+        "Keep relevant details about what happened.",
+        "Follow instructions from your organisation's Information Security Contact."
+      ],
+      "actions_to_avoid": [
+        "Do not conceal or downplay what happened; accidental disclosure can happen.",
+        "Do not delete information that may help explain what happened.",
+        "Do not notify people outside your organisation unless authorised to do so."
+      ],
+      "next_step_instructions": "Contact your organisation's Information Security Contact promptly and follow its instructions about the information and any further sharing."
+    },
+    {
+      "id": "suspicious_computer_behaviour",
+      "title": "Suspicious computer behaviour",
+      "description": "A work computer or device is behaving in a way that seems unusual or unexplained.",
+      "recognition_indicators": [
+        "Unexpected messages or pop-ups appear.",
+        "Software behaves in a way you do not recognise.",
+        "Files or settings have changed without an explanation you know about."
+      ],
+      "practical_examples": [
+        "After opening an unexpected file, unfamiliar pop-ups appear and a work application behaves differently."
+      ],
+      "recommended_actions": [
+        "Stop interacting with suspicious content.",
+        "Report the behaviour promptly.",
+        "If known, describe what happened just before the unusual behaviour began.",
+        "Follow instructions from your organisation's IT Support."
+      ],
+      "actions_to_avoid": [
+        "Do not install unfamiliar security software.",
+        "Do not investigate the device beyond your assigned responsibilities.",
+        "Do not delete files or reset the device unless you are instructed to do so."
+      ],
+      "next_step_instructions": "Contact your organisation's IT Support and follow its instructions. Describe what you saw and what you were doing immediately beforehand, if known."
+    },
+    {
+      "id": "other_or_unsure",
+      "title": "Other or unsure",
+      "description": "You have a concern that does not clearly fit another category, or whose cause you cannot explain.",
+      "recognition_indicators": [
+        "Something unusual happened but it does not match the other options.",
+        "You are concerned even though you cannot explain the event technically."
+      ],
+      "practical_examples": [
+        "You notice an unexpected change to a work service but are unsure what caused it or which category fits."
+      ],
+      "recommended_actions": [
+        "Report the concern even if you do not know its cause.",
+        "Describe what you observed in ordinary language.",
+        "Provide what you know and leave uncertain details open.",
+        "Seek assistance from your organisation's Information Security Contact."
+      ],
+      "actions_to_avoid": [
+        "Do not ignore the concern only because you are unsure how to classify it.",
+        "Do not guess or invent a technical explanation.",
+        "Do not investigate beyond your assigned responsibilities."
+      ],
+      "next_step_instructions": "Contact your organisation's Information Security Contact and explain what you observed. It is acceptable not to know what caused it."
+    }
+  ]
+}

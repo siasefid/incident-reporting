@@ -1,0 +1,16 @@
+__pycache__
+.pytest_cache
+.ruff_cache
+.venv
+tests
+*.pyc
+*.pyo
+*.egg-info
+build
+dist
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-*
+data
+.data

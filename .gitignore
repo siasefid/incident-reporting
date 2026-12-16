@@ -11,6 +11,29 @@ venv/
 # Python cache
 __pycache__/
 *.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+coverage/
+dist/
+
+# Local databases and generated data
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-*
+.data/
+
+# Playwright browser downloads and generated results
+**/.playwright-browsers/
+**/ms-playwright/
+**/playwright-browsers/
+playwright-report/
+test-results/
+
+# Playwright
+playwright/.cache/
 
 # macOS
 .DS_Store
@@ -18,3 +41,10 @@ __pycache__/
 # IDE
 .vscode/
 .idea/
+
+# Private project planning
+/PROJECT_PLAN.md
+/AGENTS.md
+
+# Private research documentation
+/docs/

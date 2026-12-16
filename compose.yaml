@@ -1,0 +1,35 @@
+name: iits_participant_v0_9_0
+
+services:
+  app:
+    image: ghcr.io/REPLACE_WITH_OWNER/iits-incident-guide:v0.9.0
+    environment:
+      APP_ENV: participant
+      APP_VERSION: 0.9.0
+      DATABASE_PATH: /data/incident_reports.sqlite3
+      FRONTEND_DIST_PATH: /app/frontend
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - participant_reports:/data
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "from urllib.request import urlopen; urlopen('http://127.0.0.1:8080/api/v1/health', timeout=2)"
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 10s
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=16m,mode=1777
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    restart: unless-stopped
+
+volumes:
+  participant_reports: {}

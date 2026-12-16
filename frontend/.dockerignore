@@ -1,0 +1,14 @@
+node_modules
+dist
+playwright-report
+test-results
+.playwright-browsers
+ms-playwright
+playwright-browsers
+.git
+.env*
+tests
+playwright.config.js
+scripts
+eslint.config.js
+src/test-setup.js
